@@ -22,6 +22,22 @@ Exercicios_Nivelamento_DataLab/
 │   └── lista_02_estrutura_de_decisao.ipynb
 ├── 03_Estrutura_de_Repeticao/
 │   └── lista_03_estrutura_de_repeticao.ipynb
+├── 04_Tratamento_de_Excecoes/
+│   └── lista_04_tratamento_de_excecoes.ipynb
+├── 05_Listas/
+│   └── lista_05_listas.ipynb
+├── 06_Tuplas/
+│   └── lista_06_tuplas.ipynb
+├── 07_Sets/
+│   └── lista_07_sets.ipynb
+├── 08_Dicionarios/
+│   └── lista_08_dicionarios.ipynb
+├── 09_Comprehensions/
+│   └── lista_09_comprehensions.ipynb
+├── 10_Funcoes/
+│   └── lista_10_funcoes.ipynb
+├── 11_POO/
+│   └── lista_11_poo.ipynb
 ├── GUIA.md        ← guia detalhado: como resolver, erros comuns, Git
 └── README.md      ← você está aqui
 ```
@@ -31,6 +47,14 @@ Exercicios_Nivelamento_DataLab/
 | **01** | Estrutura Sequencial | `input()`, `int()`/`float()`, operadores, f-strings, `math.ceil()` |
 | **02** | Estrutura de Decisão | `if`/`elif`/`else`, comparações, `and`/`or`/`not` |
 | **03** | Estrutura de Repetição | `for`, `range()`, `while`, `break`, acumuladores, listas |
+| **04** | Tratamento de Exceções | `try`/`except`/`else`/`finally`, `ValueError`, `IndexError`, `KeyError`, `ZeroDivisionError` |
+| **05** | Listas | índices, `append`/`insert`/`pop`/`remove`, `sort`/`sorted`, `enumerate()` |
+| **06** | Tuplas | imutabilidade, `count`/`index`, empacotamento e desempacotamento |
+| **07** | Sets | valores únicos, `add`/`remove`/`discard`, união, interseção, diferença, `frozenset` |
+| **08** | Dicionários | chave: valor, `get`, `items()`, `update`, `setdefault`, dicionários aninhados |
+| **09** | Comprehensions | list/set/dict comprehension, filtros, `if/else`, `zip()`, generator expressions |
+| **10** | Funções | `def`, `return`, `*args`/`**kwargs`, escopo, type hints, docstrings, `raise`, `lambda`, decorators |
+| **11** | POO | classes, `self`, `@property`, herança, `super()`, polimorfismo, `ABC`, métodos especiais, `@dataclass` |
 
 Cada lista tem **9 exercícios**:
 
@@ -40,7 +64,11 @@ Cada lista tem **9 exercícios**:
 | 🟡 Médio | 3 | Exige combinar conceitos e prestar atenção nos detalhes. |
 | 🔴 Difícil | 3 | Problemas maiores, com várias etapas. Planeje antes de codar! |
 
-> 💡 **Faça as listas em ordem** (01 → 02 → 03). Cada uma usa o que foi aprendido na anterior.
+> 💡 **Faça as listas em ordem** (01 → 11). Cada uma usa o que foi aprendido nas anteriores: a lista de exceções, por exemplo, reaparece tratando erros em listas e dicionários.
+
+> 📘 **Só cai o que foi dado em aula.** Os exercícios usam apenas o conteúdo das aulas e do material do nivelamento. Se você sentir falta de algo, provavelmente existe um jeito mais simples com o que já foi visto.
+
+> 🧪 **Listas 10 (Funções) e 11 (POO)** vêm com uma **célula de teste pronta** em cada exercício: você escreve a função ou classe e roda o teste para conferir com a saída esperada.
 
 ---
 
