@@ -81,6 +81,35 @@ Multa a pagar: R$ 50.00        ← o programa mostrou
 
 > As mensagens **não precisam ser idênticas** às do exemplo. O que importa é a lógica e os resultados.
 
+### Exercícios com dados prontos (listas 04 a 09)
+
+Muitos exercícios já trazem dados na célula de código (uma lista de vendas, um dicionário de estoque...):
+
+```python
+# Exercício 02 — Raio-X das vendas
+# Dados do exercício (não altere):
+vendas = [20, 10, 1000, 35, 900, 120]
+
+# Escreva sua solução abaixo:
+```
+
+Use esses dados na sua solução. Neles, em vez de *Exemplo de execução*, aparece a **Saída esperada**: o que o seu código deve mostrar com aqueles dados. Depois de acertar, experimente trocar os dados e veja se o programa continua funcionando.
+
+### Exercícios com célula de teste 🧪 (listas 10 e 11)
+
+Em **Funções** e **POO**, cada exercício tem **duas** células de código:
+
+```text
+[ célula da solução ]   ← você escreve a função/classe aqui e executa
+[ 🧪 célula de teste ]  ← já vem pronta: só execute (não altere)
+```
+
+1. Escreva a função ou classe e execute a célula (aparentemente "nada acontece": a função só foi **definida**);
+2. Execute a célula de teste: ela **chama** o que você criou;
+3. Compare com a **saída esperada** do enunciado.
+
+Se o teste der `NameError`, você esqueceu de executar a célula da solução ou escreveu o nome da função diferente do pedido.
+
 ---
 
 ## 4. Método em 5 passos para resolver qualquer exercício
@@ -169,6 +198,28 @@ A variável não existe ainda: erro de digitação, ou você está usando algo d
 
 ### ❌ Resultado com muitas casas decimais (`0.30000000000000004`)
 É normal: computadores representam decimais de forma aproximada. Para exibir, formate: `f'{valor:.2f}'`.
+
+### Erros comuns das listas 04 a 11
+
+| Sintoma | Causa provável | Correção |
+|---|---|---|
+| `except:` "engole" erros estranhos | `except` sem tipo pega **tudo**, até erro de digitação | use o tipo esperado: `except ValueError:` |
+| `resultado = lista.sort()` vira `None` | `sort()` ordena no lugar e devolve `None` | use `lista.sort()` sozinho ou `sorted(lista)` |
+| `[1, 2, [3, 4]]` em vez de `[1, 2, 3, 4]` | usou `append` para juntar listas | use `extend` ou `lista1 + lista2` |
+| alterou `p` no `for p in precos` e a lista não mudou | o *for each* entrega cópias dos valores | use `for i in range(len(precos)):` e `precos[i] = ...` |
+| `TypeError: 'tuple' object does not support item assignment` | tuplas são imutáveis | converta para lista, altere e volte para tupla |
+| `("mouse")` não é tupla | o que cria a tupla é a **vírgula** | `("mouse",)` |
+| `{}` vazio não é set | `{}` cria um **dicionário** | `set()` |
+| ordem do set "mudou sozinha" | sets não têm ordem | para exibir em ordem, `sorted(meu_set)` |
+| `KeyError` no dicionário | a chave não existe | `if chave in dic:`, `dic.get(chave)` ou `try/except KeyError` |
+| `"mouse" in produto` deu `False` | `in` em dicionário olha as **chaves** | `"mouse" in produto.values()` |
+| gerador "vazio" na segunda vez | geradores só podem ser percorridos **uma vez** | crie de novo ou use uma lista |
+| a função imprime, mas a variável recebe `None` | faltou `return` (`print` não devolve nada) | `return resultado` |
+| lista padrão "lembra" de chamadas anteriores | `def f(lista=[])` cria a lista **uma vez só** | `def f(lista=None)` e `if lista is None: lista = []` |
+| `TypeError: ... missing 1 required positional argument: 'self'` | chamou o método pela classe, sem objeto | crie o objeto: `p = Produto(...)` e chame `p.metodo()` |
+| `AttributeError` em atributo da classe mãe | o `__init__` da filha não chamou o da mãe | `super().__init__(...)` |
+| todos os objetos compartilham a mesma lista | lista criada como atributo de **classe** | crie no `__init__`: `self.itens = []` |
+| `TypeError: Can't instantiate abstract class` | a classe filha não implementou todos os `@abstractmethod` | implemente os métodos abstratos na filha |
 
 ---
 
